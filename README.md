@@ -110,8 +110,7 @@ Authorization: Bearer <token>
 
 **1️⃣ Signup**
 
-- Validates the email format
-- Checks that the email is unique
+- Checks that an email is present and unique
 - Hashes the password with bcrypt
 - Saves the user to the database
 
